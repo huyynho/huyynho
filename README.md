@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Huy Le
 
-<!--
-**huyynho/huyynho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Developer Engineer
 
-Here are some ideas to get you started:
+I'm a Developer Engineer with experience in building and maintaining web applications, APIs, and automation solutions. I enjoy solving real-world problems, improving system performance, and learning modern technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+* Backend: C#, .NET, ASP.NET Core
+* Frontend: Angular, TypeScript, JavaScript
+* Database: SQL Server, Oracle
+* Tools: Git, Docker, Postman, Azure DevOps
+
+## 📌 What I'm Working On
+
+* Building scalable backend services
+* Improving CI/CD workflows
+* Developing automation testing solutions
+* Learning cloud and system design
+
+## 📫 Contact
+
+* Email: huyln.dev@gmail.com
+* Phone: 0387 388 881
+
+---
+
+⭐ Always learning, building, and improving.
